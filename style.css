@@ -1,0 +1,18 @@
+.caja {
+  width: 150px;
+  height: 150px;
+  border: 3px solid black;
+  margin: 20px; 
+}
+
+.roja {
+  background-color: red;
+}
+
+.verde {
+  background-color: green;
+}
+
+.azul {
+  background-color: blue;
+}
